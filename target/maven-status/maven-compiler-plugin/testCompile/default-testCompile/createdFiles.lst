@@ -1,0 +1,7 @@
+com\CRM\Scenario1\Scenario1.class
+com\CRM\Page\LoginPage.class
+com\CRM\Test\AdminTest.class
+com\testlisteners\ExtentManager.class
+com\testlisteners\ExtentITestNGListeneres.class
+com\CRM\Page\AdminPage.class
+com\CRM\Test\LoginTest.class
